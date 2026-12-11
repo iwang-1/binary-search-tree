@@ -1,5 +1,8 @@
 # binary-search-tree
 
+[![CI](https://github.com/iwang-1/binary-search-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/iwang-1/binary-search-tree/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 A generic binary search tree in Java: ordered by a caller-supplied comparator, with a fixed capacity that throws `TreeIsFullException` when exceeded.
 
 ```bash
